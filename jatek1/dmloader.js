@@ -409,9 +409,9 @@ var FileLoader = {
 var EngineLoader = {
     arc_sha1: "",
     wasm_sha1: "",
-    wasm_size: 3156971,
+    wasm_size: 3147235,
     wasmjs_sha1: "",
-    wasmjs_size: 273586,
+    wasmjs_size: 258076,
     wasm_pthread_sha1: "",
     wasm_pthread_size: 2000000,
     wasmjs_pthread_sha1: "",
