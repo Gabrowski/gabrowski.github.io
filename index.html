@@ -3,103 +3,235 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Gabrowski Games</title>
-  
-  <!-- Google AdSense kód -->
+  <meta name="description" content="Discover Build The Communism, a browser game by Gabrowski Games. Find game details, technical information, and launch instructions.">
+  <title>Gabrowski Games - Build The Communism</title>
+
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6682233817586832"
      crossorigin="anonymous"></script>
 
   <style>
-    /* Alap oldalbeállítások */
+    :root {
+      color-scheme: dark;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: #0d1117;
+      color: #e6edf3;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
     body {
       margin: 0;
-      padding: 20px;
-      background-color: #0d0d0d;
-      color: #e0e0e0;
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-      display: flex;
-      justify-content: center;
+      line-height: 1.7;
     }
 
-    /* Fő konténer */
+    a {
+      color: #7ee7f2;
+    }
+
+    a:focus-visible {
+      outline: 3px solid #7ee7f2;
+      outline-offset: 4px;
+    }
+
     .container {
-      width: 100%;
-      max-width: 960px;
-      text-align: center;
+      width: min(100% - 40px, 900px);
+      margin: 0 auto;
     }
 
-    /* Fejléc */
     header {
-      padding: 20px 0 30px 0;
-      border-bottom: 1px solid #222;
-      margin-bottom: 30px;
+      padding: 54px 0 34px;
+      border-bottom: 1px solid #26313c;
     }
 
-    header h1 {
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+
+    .brand-logo {
+      width: 148px;
+      height: 148px;
+      flex: 0 0 auto;
+      object-fit: contain;
+    }
+
+    header p {
+      max-width: 650px;
+      margin: 12px 0 0;
+      color: #b7c4d1;
+      font-size: 1.1rem;
+    }
+
+    h1,
+    h2,
+    h3 {
+      line-height: 1.25;
+    }
+
+    h1 {
       margin: 0;
-      color: #00e5ff;
-      font-size: 2.5em;
-      letter-spacing: 2px;
-      text-transform: uppercase;
+      color: #7ee7f2;
+      font-size: clamp(2rem, 6vw, 3.2rem);
+      letter-spacing: 0.04em;
     }
 
-    /* Játék ablaka (16:9 arány) */
-    .game-window {
-      width: 100%;
-      aspect-ratio: 16 / 9;
-      background-color: #000000;
-      border: 2px solid #00e5ff;
-      border-radius: 8px;
-      overflow: hidden;
-      box-shadow: 0 8px 25px rgba(0, 229, 255, 0.15);
+    main {
+      padding: 34px 0 60px;
     }
 
-    .game-window iframe {
-      width: 100%;
-      height: 100%;
-      border: none;
+    section {
+      margin-top: 34px;
     }
 
-    /* Google AdSense hirdetési sáv */
-    .ad-container {
-      margin-top: 30px;
-      padding: 15px;
-      min-height: 90px;
-      background-color: #161616;
-      border: 1px dashed #2c2c2c;
+    h2 {
+      margin: 0 0 12px;
+      font-size: 1.6rem;
+    }
+
+    p {
+      margin: 0 0 14px;
+    }
+
+    .game-card {
+      padding: 26px;
+      border: 1px solid #344454;
+      border-radius: 12px;
+      background: #151d26;
+    }
+
+    .game-card h2 {
+      color: #7ee7f2;
+    }
+
+    .game-details {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 24px;
+      margin: 18px 0 24px;
+      color: #b7c4d1;
+    }
+
+    .game-details p {
+      margin: 0;
+    }
+
+    .play-link {
+      display: inline-block;
+      padding: 11px 18px;
       border-radius: 6px;
+      background: #00a9bd;
+      color: #071216;
+      font-weight: 700;
+      text-decoration: none;
     }
 
-    .ad-label {
-      display: block;
-      font-size: 0.7em;
-      color: #555;
-      text-transform: uppercase;
-      letter-spacing: 1px;
-      margin-bottom: 8px;
+    .play-link:hover {
+      background: #42d4e2;
+    }
+
+    .note {
+      padding-left: 16px;
+      border-left: 3px solid #00a9bd;
+      color: #b7c4d1;
+    }
+
+    footer {
+      padding: 22px 0;
+      border-top: 1px solid #26313c;
+      color: #9aa8b5;
+      font-size: 0.95rem;
+    }
+
+    @media (max-width: 520px) {
+      .container {
+        width: min(100% - 28px, 900px);
+      }
+
+      header {
+        padding-top: 36px;
+      }
+
+      .brand {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
+      }
+
+      .brand-logo {
+        width: 112px;
+        height: 112px;
+      }
+
+      .game-card {
+        padding: 20px;
+      }
     }
   </style>
 </head>
 <body>
-
-  <div class="container">
-    <!-- Fejléc -->
-    <header>
-      <h1>Gabrowski Games</h1>
-    </header>
-
-    <!-- Játék ablaka -->
-    <div class="game-window">
-      <!-- A Defold játékod mappájára mutató link -->
-      <iframe src="jatek1/index.html" allowfullscreen="true"></iframe>
+  <header>
+    <div class="container">
+      <div class="brand">
+        <img class="brand-logo" src="assets/logo_kor.png" alt="" width="148" height="148">
+        <div>
+          <h1>Gabrowski Games</h1>
+          <p>
+            Welcome! Find information about the browser game currently
+            available here before launching it on its own page.
+          </p>
+        </div>
+      </div>
     </div>
+  </header>
 
-    <!-- Google AdSense reklám helye -->
-    <div class="ad-container">
-      <span class="ad-label">Advertisement</span>
-      <!-- IDE ILLESZD BE A GOOGLE ADSENSE DISPLAY HIRDETÉSI EGYSÉG KÓDJÁT -->
+  <main class="container">
+    <section class="game-card" aria-labelledby="game-title">
+      <h2 id="game-title">Build The Communism</h2>
+      <p>
+        The version of Build The Communism available here is an HTML5 browser
+        game, release 1.0.8. It opens on a separate page, so you can read the
+        game information here before entering the game.
+      </p>
+      <div class="game-details" aria-label="Game details">
+        <p><strong>Release:</strong> 1.0.8</p>
+        <p><strong>Platform:</strong> HTML5 browser game</p>
+        <p><strong>Engine:</strong> Defold</p>
+      </div>
+      <a class="play-link" href="jatek1/">Play the game</a>
+    </section>
+
+    <section aria-labelledby="about-title">
+      <h2 id="about-title">About the game</h2>
+      <p>
+        The game runs in your browser using the HTML5 version of the Defold
+        engine. Its page uses a portrait 360 × 640 canvas and adjusts its
+        display size to the browser window. No separate app installation is
+        needed.
+      </p>
+    </section>
+
+    <section aria-labelledby="start-title">
+      <h2 id="start-title">Starting the game and troubleshooting</h2>
+      <p>
+        Select “Play the game” to open it on its own page. An active internet
+        connection and a modern browser that supports HTML5 and WebGL are
+        required. The initial load may take a few seconds.
+      </p>
+      <p class="note">
+        If your browser reports a WebGL error, update your browser and try
+        again on a device that supports WebGL. The game cannot run if your
+        browser or device does not support this technology.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>Gabrowski Games · Build The Communism 1.0.8 · HTML5</p>
     </div>
-  </div>
-
+  </footer>
 </body>
 </html>
